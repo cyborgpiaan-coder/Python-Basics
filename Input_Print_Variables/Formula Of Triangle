@@ -1,0 +1,4 @@
+B=int(input("Enter The Altitude: "))
+A=int(input("Enter The Base: "))
+C=B*A
+print("The Area Of Triange is",C/2)

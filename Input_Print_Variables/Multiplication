@@ -1,0 +1,3 @@
+N=int(input("Enter a number to multiply it: "))
+B=int(input("Enter a number to multiply it: "))
+print("The Multiplication of",N,"and",B,"is",N*B)

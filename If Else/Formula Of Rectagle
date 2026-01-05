@@ -1,0 +1,5 @@
+L=int(input("Enter a Number: "))
+B=int(input("Enter a Number: "))
+print("The Rectangles Area Is",L*B)
+A=L+B
+print("The Rectangles Perimeter is",2*A)

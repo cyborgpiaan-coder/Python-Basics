@@ -1,0 +1,6 @@
+a=int(input("Enter A number: "))
+b=int(a/60)
+c=int(a%60)
+d=int(c/60)
+e=int(c%60)
+print(b,"Hours",d,"Minutes",c,"Second")

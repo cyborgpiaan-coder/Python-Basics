@@ -1,0 +1,11 @@
+n=int(input("Type Your Marks: "))
+if n>=90 and n <=100:
+    print("You Have A Grade")
+elif n>=80 and n<=90:
+    print("You Have B Grade")
+elif n>=60 and n<=70:
+    print("You Have C Grade")
+elif n<=60:
+    print("You Have D Grade")
+else:
+    print("Invalid Input")
