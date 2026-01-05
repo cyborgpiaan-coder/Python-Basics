@@ -1,0 +1,4 @@
+import math
+n=float(input("Enter a number"))
+z=(4/3)*math.pi*(n**3)
+print(z)
